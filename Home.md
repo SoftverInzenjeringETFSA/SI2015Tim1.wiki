@@ -25,3 +25,6 @@
 3.  [Korisnički interfejsi](https://github.com/SoftverInzenjeringETFSA/SI2015Tim1/blob/master/Task3/UIS_v2.pdf)
 
 4.  [SRSv2 (nakon izmjena)](https://github.com/SoftverInzenjeringETFSA/SI2015Tim1/blob/master/SRS/SRS_v2.pdf)
+
+### Projektni zadatak 4
+* [Upustvo za postavljanje razvojnog okruženja](https://github.com/SoftverInzenjeringETFSA/SI2015Tim1/blob/master/Task4/Tim1-Upustvo_za_razvojno_okruzenje.pdf)
