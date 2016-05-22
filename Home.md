@@ -28,3 +28,8 @@
 
 ### Projektni zadatak 4
 * [Uputstvo za postavljanje razvojnog okruženja](https://github.com/SoftverInzenjeringETFSA/SI2015Tim1/blob/master/Task4/Tim1-Upustvo_za_razvojno_okruzenje_v2.pdf)
+
+### Projektni zadatak 5
+* [Uputstvo za instalaciju]
+(https://github.com/SoftverInzenjeringETFSA/SI2015Tim1/blob/master/Task5/InstalacijaUputstvo.pdf)
+* [Instalacija]
