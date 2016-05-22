@@ -33,3 +33,4 @@
 * [Uputstvo za instalaciju]
 (https://github.com/SoftverInzenjeringETFSA/SI2015Tim1/blob/master/Task5/InstalacijaUputstvo.pdf)
 * [Instalacija]
+(https://github.com/SoftverInzenjeringETFSA/SI2015Tim1/blob/master/Task5/SIDEVSApp.zip)
